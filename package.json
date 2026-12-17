@@ -1,0 +1,29 @@
+{
+  "name": "framer-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Add product cards and a hosted cart to Framer with Flint Pay. A copyable React component for sellers who already use Stripe.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "test": "node --test shop.test.mjs",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.2",
+    "playwright": "1.62.1"
+  }
+}

@@ -33,7 +33,7 @@ Open the local URL Vite prints. The sample uses original illustrations and makes
 
 The component [reads the public shop](https://developers.withflintpay.com/docs/guides/shops#read-the-shop) on load. This reserves no stock. Flint checks availability again at checkout and handles product choices, delivery and gift card redemption. A missing or live `Flint-Mode` header, inactive shop, unexpected checkout address, variable price or sale price hides all shop links. Check the shop settings and select **Try again**.
 
-This example accepts only test shops on `checkout.withflintpay.com`. Before your first live Flint payment, you can [connect an eligible US Stripe account](https://developers.withflintpay.com/docs/guides/migrating-from-stripe#keep-your-stripe-account). [Flint fees](https://withflintpay.com/pricing#own-stripe) apply in addition to Stripe fees. Review [going live](https://developers.withflintpay.com/docs/guides/going-live) separately.
+This example accepts only test shops. Before your first live Flint payment, you can [connect an eligible US Stripe account](https://developers.withflintpay.com/docs/guides/migrating-from-stripe#keep-your-stripe-account). [Flint fees](https://withflintpay.com/pricing#own-stripe) apply in addition to Stripe fees. Review [going live](https://developers.withflintpay.com/docs/guides/going-live) separately.
 
 ## Check your changes
 

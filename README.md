@@ -4,7 +4,7 @@ Add product cards to your Framer site with one [React code component](FlintShop.
 
 Already taking payments with Stripe? Keep your current payment links in place while you try a separate Flint shop. The component reads products from Flint. It doesn't call Stripe or import your Stripe catalog.
 
-[Sign up for Flint Pay](https://app.withflintpay.com/sign-up?ref=github-framer-ecommerce) · [Shop setup](https://developers.withflintpay.com/docs/guides/shops#create-a-shop-in-the-dashboard) · [All examples](https://github.com/flint-pay/examples)
+[Sign up for Flint Pay](https://app.withflintpay.com/sign-up?ref=github-framer-ecommerce) · [Shop setup](https://developers.withflintpay.com/docs/guides/shops?ref=github-framer-ecommerce#create-a-shop-in-the-dashboard) · [All examples](https://github.com/flint-pay/examples)
 
 ![Local preview of a Framer shop with a travel mug, a gift card and a sold-out notebook](docs/preview.png)
 
@@ -27,13 +27,13 @@ Open the local URL Vite prints. The sample uses original illustrations and makes
 
 ## Show your sandbox products
 
-1. In a [Flint sandbox](https://developers.withflintpay.com/docs/guides/sandboxes), create an active USD shop with fixed prices. Try a $24 travel mug and a $10 gift card. For the mug, set up a shipping location, stock and delivery. Add product photos in Flint if you want them on the cards.
+1. In a [Flint sandbox](https://developers.withflintpay.com/docs/guides/sandboxes?ref=github-framer-ecommerce), create an active USD shop with fixed prices. Try a $24 travel mug and a $10 gift card. For the mug, set up a shipping location, stock and delivery. Add product photos in Flint if you want them on the cards.
 2. Copy the public **Shop ID** from **Shops** into the empty quotes in `const shopId: string = ""` in `FlintShop.tsx`. Never paste an API key.
 3. Reload Preview. Look for **Test shop**, your product names and prices. Available cards now open their Flint product pages. **View cart** opens the hosted cart. If the preview frame blocks navigation, open the link in a new tab.
 
-The component [reads the public shop](https://developers.withflintpay.com/docs/guides/shops#read-the-shop) on load. This reserves no stock. Flint checks availability again at checkout and handles product choices, delivery and gift card redemption. A missing or live `Flint-Mode` header, inactive shop, unexpected checkout address, variable price or sale price hides all shop links. Check the shop settings and select **Try again**.
+The component [reads the public shop](https://developers.withflintpay.com/docs/guides/shops?ref=github-framer-ecommerce#read-the-shop) on load. This reserves no stock. Flint checks availability again at checkout and handles product choices, delivery and gift card redemption. A missing or live `Flint-Mode` header, inactive shop, unexpected checkout address, variable price or sale price hides all shop links. Check the shop settings and select **Try again**.
 
-This example accepts only test shops. Before your first live Flint payment, you can [connect an eligible US Stripe account](https://developers.withflintpay.com/docs/guides/migrating-from-stripe#keep-your-stripe-account). [Flint fees](https://withflintpay.com/pricing#own-stripe) apply in addition to Stripe fees. Review [going live](https://developers.withflintpay.com/docs/guides/going-live) separately.
+This example accepts only test shops. Before your first live Flint payment, you can [connect an eligible US Stripe account](https://developers.withflintpay.com/docs/guides/migrating-from-stripe?ref=github-framer-ecommerce#keep-your-stripe-account). [Flint fees](https://withflintpay.com/pricing?ref=github-framer-ecommerce#own-stripe) apply in addition to Stripe fees. Review [going live](https://developers.withflintpay.com/docs/guides/going-live?ref=github-framer-ecommerce) separately.
 
 ## Check your changes
 
